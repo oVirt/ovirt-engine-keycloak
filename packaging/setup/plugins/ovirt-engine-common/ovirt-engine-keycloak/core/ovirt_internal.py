@@ -538,7 +538,7 @@ class Plugin(plugin.PluginBase):
                 self.environment[
                     okkcons.ConfigEnv.KEYCLOAK_CLI_ADMIN_SCRIPT
                 ],
-                'get-roles',
+                'add-roles',
                 '--config', self._tempKcadmConfigPath,
                 '-r', okkcons.Const.KEYCLOAK_INTERNAL_REALM,
                 '--uusername', username,
